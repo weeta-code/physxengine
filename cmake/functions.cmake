@@ -43,4 +43,6 @@ function( build_test target_name sources headers links config_files )
       )
    endif()
 
+   add_test( NAME ${target} COMMAND ${target} )
+
 endfunction()

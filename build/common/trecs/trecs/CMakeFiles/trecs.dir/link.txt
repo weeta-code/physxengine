@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -arch arm64 -dynamiclib -Wl,-headerpad_max_install_names -o ../../../bin/libtrecs.dylib -install_name @rpath/libtrecs.dylib CMakeFiles/trecs.dir/src/allocator.cpp.o CMakeFiles/trecs.dir/src/component_manager.cpp.o CMakeFiles/trecs.dir/src/entity_manager.cpp.o CMakeFiles/trecs.dir/src/system_manager.cpp.o

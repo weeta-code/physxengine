@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "../bin/libviz.dylib"
+  "../bin/libviz.pdb"
+  "CMakeFiles/viz.dir/basic_shader.cpp.o"
+  "CMakeFiles/viz.dir/basic_shader.cpp.o.d"
+  "CMakeFiles/viz.dir/callbacks.cpp.o"
+  "CMakeFiles/viz.dir/callbacks.cpp.o.d"
+  "CMakeFiles/viz.dir/default_camera_controller.cpp.o"
+  "CMakeFiles/viz.dir/default_camera_controller.cpp.o.d"
+  "CMakeFiles/viz.dir/flat_mesh_buffer.cpp.o"
+  "CMakeFiles/viz.dir/flat_mesh_buffer.cpp.o.d"
+  "CMakeFiles/viz.dir/glad/src/glad.c.o"
+  "CMakeFiles/viz.dir/glad/src/glad.c.o.d"
+  "CMakeFiles/viz.dir/imgui/backends/imgui_impl_glfw.cpp.o"
+  "CMakeFiles/viz.dir/imgui/backends/imgui_impl_glfw.cpp.o.d"
+  "CMakeFiles/viz.dir/imgui/backends/imgui_impl_opengl3.cpp.o"
+  "CMakeFiles/viz.dir/imgui/backends/imgui_impl_opengl3.cpp.o.d"
+  "CMakeFiles/viz.dir/imgui/imgui.cpp.o"
+  "CMakeFiles/viz.dir/imgui/imgui.cpp.o.d"
+  "CMakeFiles/viz.dir/imgui/imgui_demo.cpp.o"
+  "CMakeFiles/viz.dir/imgui/imgui_demo.cpp.o.d"
+  "CMakeFiles/viz.dir/imgui/imgui_draw.cpp.o"
+  "CMakeFiles/viz.dir/imgui/imgui_draw.cpp.o.d"
+  "CMakeFiles/viz.dir/imgui/imgui_tables.cpp.o"
+  "CMakeFiles/viz.dir/imgui/imgui_tables.cpp.o.d"
+  "CMakeFiles/viz.dir/imgui/imgui_widgets.cpp.o"
+  "CMakeFiles/viz.dir/imgui/imgui_widgets.cpp.o.d"
+  "CMakeFiles/viz.dir/imgui/misc/cpp/imgui_stdlib.cpp.o"
+  "CMakeFiles/viz.dir/imgui/misc/cpp/imgui_stdlib.cpp.o.d"
+  "CMakeFiles/viz.dir/opengl_renderer.cpp.o"
+  "CMakeFiles/viz.dir/opengl_renderer.cpp.o.d"
+  "CMakeFiles/viz.dir/util.cpp.o"
+  "CMakeFiles/viz.dir/util.cpp.o.d"
+  "CMakeFiles/viz.dir/viz_renderer.cpp.o"
+  "CMakeFiles/viz.dir/viz_renderer.cpp.o.d"
+  "CMakeFiles/viz.dir/viztypeconverters.cpp.o"
+  "CMakeFiles/viz.dir/viztypeconverters.cpp.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C CXX)
+  include(CMakeFiles/viz.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

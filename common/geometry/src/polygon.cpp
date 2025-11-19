@@ -20,12 +20,13 @@ namespace polygon
       const Vector3 & a, const Vector3 & b, const Vector3 & q, bool eq
    )
    {
+      const float epsilon = 1e-5f;
       if (eq)
       {
-         return ((b - a).crossProduct(q - a))[2] >= 0.0f;
+         return ((b - a).crossProduct(q - a))[2] >= -epsilon;
       }
 
-      return ((b - a).crossProduct(q - a))[2] > 0.0f;
+      return ((b - a).crossProduct(q - a))[2] > epsilon;
    }
 
    bool halfPlane(
@@ -36,12 +37,13 @@ namespace polygon
       bool eq
    )
    {
+      const float epsilon = 1e-5f;
       if (eq)
       {
-         return ((b - a).crossProduct(q - a)).dot(n) >= 0.0f;
+         return ((b - a).crossProduct(q - a)).dot(n) >= -epsilon;
       }
 
-      return ((b - a).crossProduct(q - a)).dot(n) > 0.0f;
+      return ((b - a).crossProduct(q - a)).dot(n) > epsilon;
    }
 
    void convexIntersection(

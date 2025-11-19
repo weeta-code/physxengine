@@ -94,5 +94,6 @@ endif()
 
 if ( BUILD_TESTS )
     message( STATUS "building tests" )
+    enable_testing()
     add_subdirectory( tests )
 endif()

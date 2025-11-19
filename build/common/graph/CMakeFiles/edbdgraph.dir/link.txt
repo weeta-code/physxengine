@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -arch arm64 -dynamiclib -Wl,-headerpad_max_install_names -o ../../bin/libedbdgraph.dylib -install_name @rpath/libedbdgraph.dylib CMakeFiles/edbdgraph.dir/src/subgraph.cpp.o  -Wl,-rpath,/Volumes/VicSSD/Projects/PhysicsEngine-Merged/build/bin ../../bin/libedbdcontainers.dylib
